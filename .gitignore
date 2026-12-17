@@ -1,0 +1,13 @@
+.venv/
+.venv-*/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+MNIST/
+# приватне, не для публічного репозиторію
+NOTES_teacher_private.md
+HANDOFF_pytorch_9klas.md
+deck/
+main.py
